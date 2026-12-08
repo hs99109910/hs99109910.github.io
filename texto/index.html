@@ -204,8 +204,8 @@ details p{margin-top:10px;color:var(--muted)}
 .cta .btns{justify-content:center}
 .cta > img{width:60px;height:60px;border-radius:16px;margin:0 auto 16px}
 
-.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--gap);max-width:560px}
-.contact-item{min-width:0;overflow-wrap:anywhere;display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--fg);transition:border-color .2s}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:var(--gap);max-width:560px}
+.contact-item{min-width:0;display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--fg);transition:border-color .2s}
 .contact-text{display:flex;flex-direction:column;min-width:0}
 .brand-ico{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:14px}
 .instagram .brand-ico{background:radial-gradient(circle at 30% 107%,#FDF497 0%,#FDF497 5%,#FD5949 45%,#D6249F 60%,#285AEB 90%)}
@@ -215,7 +215,7 @@ details p{margin-top:10px;color:var(--muted)}
 .instagram .contact-label{color:#F77FB9}
 .telegram .contact-label{color:#5FC1EE}
 .contact-label{font-size:13px}
-.contact-item b{font-size:17px;text-align:right}
+.contact-item b{font-size:17px;text-align:right;white-space:nowrap}
 .btn .ico{width:28px;height:28px;border-radius:50%;margin-inline-end:8px;flex:none;display:block}
 footer{padding:40px 0 56px;color:var(--faint);font-size:14px;text-align:center}
 footer a{color:var(--muted)}
