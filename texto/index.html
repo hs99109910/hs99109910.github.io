@@ -192,10 +192,10 @@ section{padding:48px 0;border-top:1px solid var(--line)}
 
 /* faq */
 details{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:18px 22px;margin-bottom:12px}
-summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;align-items:center;gap:12px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1}
-details[open] summary::after{content:"–"}
+summary::before{content:"+";flex:none;width:18px;text-align:center;color:var(--gold);font-size:22px;line-height:1}
+details[open] summary::before{content:"–"}
 details p{margin-top:10px;color:var(--muted)}
 
 /* final cta */
@@ -216,7 +216,7 @@ details p{margin-top:10px;color:var(--muted)}
 .telegram .contact-label{color:#5FC1EE}
 .contact-label{font-size:13px}
 .contact-item b{font-size:17px;text-align:right}
-.btn .ico{width:26px;height:26px;border-radius:50%;background:#fff;padding:2px;margin-inline-end:8px;flex:none}
+.btn .ico{width:28px;height:28px;border-radius:50%;margin-inline-end:8px;flex:none;display:block}
 footer{padding:40px 0 56px;color:var(--faint);font-size:14px;text-align:center}
 footer a{color:var(--muted)}
 
