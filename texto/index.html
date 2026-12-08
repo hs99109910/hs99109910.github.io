@@ -204,6 +204,11 @@ details p{margin-top:10px;color:var(--muted)}
 .cta .btns{justify-content:center}
 .cta img{width:60px;height:60px;border-radius:16px;margin:0 auto 16px}
 
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--gap);max-width:560px}
+.contact-item{min-width:0;overflow-wrap:anywhere;display:flex;flex-direction:column;gap:2px;text-decoration:none;color:var(--fg);transition:border-color .2s}
+.contact-item:hover{border-color:var(--peach)}
+.contact-label{font-size:13px;color:var(--gold)}
+.contact-item b{font-size:17px;text-align:right}
 footer{padding:40px 0 56px;color:var(--faint);font-size:14px;text-align:center}
 footer a{color:var(--muted)}
 
@@ -383,6 +388,21 @@ footer a{color:var(--muted)}
       <a class="btn bazaar" href="https://cafebazaar.ir/app/com.texto.sms">دریافت از کافه‌بازار</a>
       <a class="btn myket" href="https://myket.ir/app/com.texto.sms">دریافت از مایکت</a>
     </div>
+  </div>
+</section>
+
+<section id="contact">
+  <span class="eyebrow">همکاری</span>
+  <h2>تماس با ما جهت همکاری</h2>
+  <div class="contact">
+    <a class="card contact-item" href="https://instagram.com/texto.app" rel="me noopener" target="_blank">
+      <span class="contact-label">اینستاگرام</span>
+      <b dir="ltr">texto.app</b>
+    </a>
+    <a class="card contact-item" href="https://t.me/hs1987fx" rel="noopener" target="_blank">
+      <span class="contact-label">تلگرام</span>
+      <b dir="ltr">@hs1987fx</b>
+    </a>
   </div>
 </section>
 
